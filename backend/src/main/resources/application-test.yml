@@ -1,0 +1,42 @@
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+  flyway:
+    enabled: true
+
+springdoc:
+  api-docs:
+    enabled: false
+  swagger-ui:
+    enabled: false
+
+management:
+  endpoint:
+    health:
+      show-details: always
+  health:
+    redis:
+      enabled: true
+
+cliniccare:
+  jwt:
+    # Test-only ephemeral signing key (>= 256 bits) for automated test suites
+    secret: dGVzdC1vbmx5LWVwaGVtZXJhbC1qd3Qtc2VjcmV0LWtleS1mb3ItY2xpbmljY2FyZS1haS10ZXN0cw==
+    access-expiration-ms: 900000
+    refresh-expiration-ms: 604800000
+  cookie:
+    secure: false
+    same-site: Lax
+  ai:
+    enabled: false
+    provider:
+    api-key:
+    model:
+    timeout-ms: 5000
+
+logging:
+  level:
+    com.cliniccare: INFO
+    org.testcontainers: INFO

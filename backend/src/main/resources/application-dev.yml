@@ -1,0 +1,19 @@
+springdoc:
+  api-docs:
+    enabled: true
+  swagger-ui:
+    enabled: true
+    path: /swagger-ui.html
+    operations-sorter: alpha
+    tags-sorter: alpha
+
+management:
+  endpoint:
+    health:
+      show-details: always
+
+logging:
+  level:
+    com.cliniccare: DEBUG
+    org.springframework.security: INFO
+    org.flywaydb: INFO

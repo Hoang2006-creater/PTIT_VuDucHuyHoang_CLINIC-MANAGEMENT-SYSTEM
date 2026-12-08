@@ -1,0 +1,23 @@
+springdoc:
+  api-docs:
+    enabled: false
+  swagger-ui:
+    enabled: false
+
+management:
+  endpoint:
+    health:
+      show-details: never
+
+cliniccare:
+  cookie:
+    secure: true
+    same-site: ${COOKIE_SAME_SITE:Strict}
+  admin-bootstrap:
+    enabled: false
+
+logging:
+  level:
+    root: WARN
+    com.cliniccare: INFO
+    org.springframework.security: WARN
